@@ -1,0 +1,10 @@
+# 機密・不要ファイル
+.env
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+*.log
+
+# （今はサーバーでcomposerを使わない運用なので vendor は追跡OK）
+# vendor/
